@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "tuple": "cpp",
+        "xiosbase": "cpp",
+        "queue": "cpp",
+        "ostream": "cpp",
+        "xstring": "cpp",
+        "utility": "cpp",
+        "vector": "cpp"
+    }
+}
